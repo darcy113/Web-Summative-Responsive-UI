@@ -1,0 +1,18 @@
+{
+  "name": "career-insights-explorer",
+  "version": "1.0.0",
+  "description": "A salary and career-market research tool for job seekers, built on the Adzuna Jobs API's compensation and labor-market analytics endpoints (salary histogram, historical trend, top hiring companies, regional demand).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.22.3"
+  },
+  "license": "MIT"
+}
