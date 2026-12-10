@@ -6,7 +6,7 @@ applying or negotiating: *What does this role typically pay? Is  pay
 trending up? Who's hiring the most? Where are the openings?*
 
 **Live demo:** 'https://www.darcy113.tech/'
-**Demo video:** `https://www.youtube.com/watch?v=jBBrRev7w4k
+**Demo video:** 
 
 This is a companion app to the **Job Search Explorer** (a separate
 project), which handles finding individual listings. This one handles
