@@ -2,7 +2,7 @@
 
 A salary and labor-market research tool for job seekers. Instead of listing
 individual job ads, it answers the questions people actually ask before
-applying or negotiating: *What does this role typically pay? Is pay
+applying or negotiating: *What does this role typically pay? Is  pay
 trending up? Who's hiring the most? Where are the openings?*
 
 **Live demo:** `web-infrastructure-od0bs03ds-darcy4.vercel.app
