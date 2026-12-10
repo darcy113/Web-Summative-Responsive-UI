@@ -1,5 +1,4 @@
-// script.js — Career Insights Explorer frontend logic.
-// Talks only to our own /api/insights proxy (never Adzuna directly).
+
 
 const form = document.getElementById('query-form');
 const statusEl = document.getElementById('status');
@@ -13,8 +12,7 @@ const monthFmt = (m) => {
   return d.toLocaleDateString(undefined, { month: 'short', year: '2-digit' });
 };
 
-// Raw data from the last successful search, kept so sort/filter controls
-// can re-render client-side without re-hitting the API.
+
 let latest = { histogram: [], topCompanies: [], geodata: [], history: [] };
 
 form.addEventListener('submit', (e) => {
