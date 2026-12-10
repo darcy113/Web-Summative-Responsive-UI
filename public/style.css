@@ -1,16 +1,4 @@
-/* ---------------------------------------------------------
-   Career Insights Explorer — "Field Report" topographic theme
-   Tokens:
-     --bg          #16241F  deep forest ink (page background)
-     --panel       #ECEFE3  pale sage paper (panel background)
-     --panel-edge  #DCE2D2  panel shadow edge
-     --ink         #1D2A22  primary text
-     --ink-soft    #4B5C4E  secondary text
-     --copper      #B5651D  accent: bars, buttons, links
-     --teal        #2F6F62  accent: trend line, secondary data
-     --contour     #24382F  topographic line color on dark bg
-   Type: Fraunces (display serif), Inter (body), JetBrains Mono (data)
---------------------------------------------------------- */
+
 
 :root {
   --bg: #16241f;
