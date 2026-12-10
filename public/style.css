@@ -1,3 +1,5 @@
+
+
 :root {
   --bg: #16241f;
   --panel: #ecefe3;
@@ -9,7 +11,9 @@
   --contour: #24382f;
   --focus: #e8b04c;
 }
+
 * { box-sizing: border-box; }
+
 body {
   margin: 0;
   min-height: 100vh;
@@ -18,6 +22,7 @@ body {
   font-family: "Inter", sans-serif;
   position: relative;
 }
+
 .terrain-bg {
   position: absolute;
   top: 0; left: 0; right: 0;
@@ -32,6 +37,7 @@ body {
   stroke: var(--contour);
   stroke-width: 2;
 }
+
 .dossier {
   position: relative;
   z-index: 1;
@@ -39,11 +45,13 @@ body {
   margin: 0 auto;
   padding: 48px 20px 64px;
 }
+
 /* ---------- Masthead ---------- */
 .masthead {
   text-align: center;
   margin-bottom: 30px;
 }
+
 .masthead__eyebrow {
   font-family: "JetBrains Mono", monospace;
   font-size: 0.75rem;
@@ -52,6 +60,7 @@ body {
   color: var(--focus);
   margin: 0 0 8px;
 }
+
 .masthead__title {
   font-family: "Fraunces", serif;
   font-weight: 700;
@@ -59,6 +68,7 @@ body {
   margin: 0 0 10px;
   color: var(--panel);
 }
+
 .masthead__subtitle {
   max-width: 560px;
   margin: 0 auto;
@@ -66,6 +76,7 @@ body {
   font-size: 0.95rem;
   line-height: 1.5;
 }
+
 /* ---------- Query card ---------- */
 .query-card {
   background: var(--panel);
@@ -75,17 +86,20 @@ body {
   box-shadow: 0 14px 30px rgba(0,0,0,0.35);
   border-left: 4px solid var(--copper);
 }
+
 .query-card__row {
   display: flex;
   flex-wrap: wrap;
   gap: 16px;
   margin-bottom: 14px;
 }
+
 .query-card__row--submit {
   align-items: center;
   justify-content: space-between;
   margin-bottom: 0;
 }
+
 .field {
   display: flex;
   flex-direction: column;
@@ -93,6 +107,7 @@ body {
   min-width: 150px;
 }
 .field--grow { flex: 1 1 220px; }
+
 .field__label {
   font-family: "JetBrains Mono", monospace;
   font-size: 0.68rem;
@@ -100,6 +115,7 @@ body {
   letter-spacing: 0.07em;
   color: var(--ink-soft);
 }
+
 input[type="text"], input[type="number"], select {
   font-family: "Inter", sans-serif;
   font-size: 0.95rem;
@@ -109,10 +125,12 @@ input[type="text"], input[type="number"], select {
   background: #fdfdf9;
   color: var(--ink);
 }
+
 input:focus, select:focus, button:focus {
   outline: 3px solid var(--focus);
   outline-offset: 1px;
 }
+
 .survey-button {
   font-family: "Fraunces", serif;
   font-weight: 600;
@@ -126,11 +144,13 @@ input:focus, select:focus, button:focus {
   transition: background 0.15s ease, transform 0.1s ease;
 }
 .survey-button:hover { background: #9a5117; transform: translateY(-1px); }
+
 .query-summary {
   font-family: "JetBrains Mono", monospace;
   font-size: 0.82rem;
   color: var(--ink-soft);
 }
+
 /* ---------- Status ---------- */
 .status {
   text-align: center;
@@ -141,35 +161,41 @@ input:focus, select:focus, button:focus {
   margin-bottom: 18px;
 }
 .status--error { color: #e08a6a; }
+
 /* ---------- Panels ---------- */
 .panels {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(440px, 1fr));
   gap: 24px;
 }
+
 .panel {
   background: var(--panel);
   border-radius: 4px;
   padding: 22px 24px 26px;
   box-shadow: 0 10px 22px rgba(0,0,0,0.3);
 }
+
 .panel__title {
   font-family: "Fraunces", serif;
   font-size: 1.3rem;
   color: var(--ink);
   margin: 0 0 4px;
 }
+
 .panel__caption {
   font-size: 0.82rem;
   color: var(--ink-soft);
   margin: 0 0 14px;
 }
+
 .panel__empty {
   font-size: 0.88rem;
   color: var(--ink-soft);
   font-style: italic;
   padding: 10px 0;
 }
+
 .controls {
   display: flex;
   flex-wrap: wrap;
@@ -178,6 +204,7 @@ input:focus, select:focus, button:focus {
   padding-bottom: 12px;
   border-bottom: 1px dashed var(--panel-edge);
 }
+
 .control {
   display: flex;
   align-items: center;
@@ -185,44 +212,52 @@ input:focus, select:focus, button:focus {
   font-size: 0.8rem;
   color: var(--ink-soft);
 }
+
 .control select, .control input {
   font-size: 0.82rem;
   padding: 5px 7px;
 }
+
 /* ---------- Histogram (horizontal elevation bars) ---------- */
 .histogram {
   display: flex;
   flex-direction: column;
   gap: 7px;
 }
+
 .histogram__row {
   display: grid;
   grid-template-columns: 90px 1fr 56px;
   align-items: center;
   gap: 10px;
 }
+
 .histogram__label {
   font-family: "JetBrains Mono", monospace;
   font-size: 0.75rem;
   color: var(--ink-soft);
   text-align: right;
 }
+
 .histogram__track {
   background: var(--panel-edge);
   border-radius: 2px;
   height: 14px;
   overflow: hidden;
 }
+
 .histogram__bar {
   height: 100%;
   background: linear-gradient(90deg, var(--teal), var(--copper));
   border-radius: 2px;
 }
+
 .histogram__count {
   font-family: "JetBrains Mono", monospace;
   font-size: 0.75rem;
   color: var(--ink-soft);
 }
+
 /* ---------- Trend (inline SVG line) ---------- */
 .trend svg { width: 100%; height: 160px; overflow: visible; }
 .trend-line {
@@ -236,12 +271,14 @@ input:focus, select:focus, button:focus {
   font-size: 9px;
   fill: var(--ink-soft);
 }
+
 /* ---------- Data tables ---------- */
 .data-table {
   width: 100%;
   border-collapse: collapse;
   font-size: 0.88rem;
 }
+
 .data-table th {
   text-align: left;
   font-family: "JetBrains Mono", monospace;
@@ -252,16 +289,19 @@ input:focus, select:focus, button:focus {
   padding: 6px 8px;
   border-bottom: 1px solid var(--panel-edge);
 }
+
 .data-table td {
   padding: 8px;
   border-bottom: 1px solid var(--panel-edge);
   color: var(--ink);
 }
+
 .data-table td:nth-child(2), .data-table td:nth-child(3),
 .data-table th:nth-child(2), .data-table th:nth-child(3) {
   text-align: right;
   font-family: "JetBrains Mono", monospace;
 }
+
 /* ---------- Footer ---------- */
 .credit {
   text-align: center;
@@ -274,11 +314,13 @@ input:focus, select:focus, button:focus {
   margin-right: auto;
 }
 .credit a { color: var(--focus); }
+
 @media (max-width: 560px) {
   .query-card__row { flex-direction: column; }
   .query-card__row--submit { flex-direction: row; }
   .histogram__row { grid-template-columns: 70px 1fr 46px; }
 }
+
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
