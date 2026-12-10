@@ -8,6 +8,7 @@ trending up? Who's hiring the most? Where are the openings?*
 **Live demo:** 'https://www.darcy113.tech/'
 **Demo video:** 'https://youtu.be/qEIajPBMM0A'
 
+
 This is a companion app to the **Job Search Explorer** (a separate
 project), which handles finding individual listings. This one handles
 researching a role before you apply.
