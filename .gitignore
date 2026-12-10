@@ -9,6 +9,7 @@ node_modules/
 npm-debug.log*
 *.log
 
+
 # OS files
 .DS_Store
 Thumbs.db
