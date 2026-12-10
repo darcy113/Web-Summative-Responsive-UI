@@ -1,16 +1,4 @@
-// server.js
-// Salary & Career Insights Explorer — Express server + secure Adzuna
-// analytics proxy.
-//
-// This app deliberately uses Adzuna's *labor-market analytics* endpoints
-// (histogram, history, top_companies, geodata) rather than the plain job
-// search endpoint — it answers "what does this role pay, where is it
-// hiring, and who's hiring for it" rather than listing individual ads.
-//
-// As with the companion Job Search Explorer, the browser never talks to
-// Adzuna directly: all four analytics calls are made server-side, using
-// credentials loaded from environment variables, so nothing secret ever
-// reaches client-side JavaScript or a public repo.
+
 
 const path = require('path');
 const express = require('express');
